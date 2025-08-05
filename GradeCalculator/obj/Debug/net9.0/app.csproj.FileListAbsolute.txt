@@ -1,0 +1,28 @@
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\bin\Debug\net9.0\app.exe
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\bin\Debug\net9.0\app.deps.json
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\bin\Debug\net9.0\app.runtimeconfig.json
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\bin\Debug\net9.0\app.dll
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\bin\Debug\net9.0\app.pdb
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\app.AssemblyInfoInputs.cache
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\app.AssemblyInfo.cs
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\app.csproj.CoreCompileInputs.cache
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\app.dll
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\refint\app.dll
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\app.pdb
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\app.genruntimeconfig.cache
+C:\Users\raphm\Desktop\Assignment-1 DCIT308\app\obj\Debug\net9.0\ref\app.dll
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\bin\Debug\net9.0\app.exe
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\bin\Debug\net9.0\app.deps.json
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\bin\Debug\net9.0\app.runtimeconfig.json
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\bin\Debug\net9.0\app.dll
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\bin\Debug\net9.0\app.pdb
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\app.AssemblyInfoInputs.cache
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\app.AssemblyInfo.cs
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\app.csproj.CoreCompileInputs.cache
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\app.dll
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\refint\app.dll
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\app.pdb
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\app.genruntimeconfig.cache
+C:\Users\raphm\Desktop\dcit318-assignment1-11016071\GradeCalculator\obj\Debug\net9.0\ref\app.dll
